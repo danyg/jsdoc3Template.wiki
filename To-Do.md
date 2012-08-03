@@ -7,5 +7,5 @@ A.init()
 en la doc de C pone
 C.init  | heredado de B en el fichero A.js:30
 * CAMBIAR YA POR EL AMOR DEL SEÑOR underscore... por algo mas eficiente.
-
 * Refactorizar x10000
+* SAMU! hace fork
