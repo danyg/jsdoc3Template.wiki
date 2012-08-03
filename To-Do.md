@@ -6,6 +6,7 @@ A -> B -> C
 A.init()
 en la doc de C pone
 C.init  | heredado de B en el fichero A.js:30
+* Encontrar alguna forma de mezclar (merge) la informacion de una propiedad o metodo heredado y sobreescrito en una clase hija. Ej, si se cambia el valor por default, o se sobreescribe un metodo que aparezca 2 veces, definido en Class Padre y Sobreescrito en Class Nieto.
 * CAMBIAR YA POR EL AMOR DEL SEÑOR underscore... por algo mas eficiente.
 * Refactorizar x10000
 * SAMU! haz commit de los cambios que haz hecho!
