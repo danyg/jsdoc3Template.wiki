@@ -10,4 +10,4 @@ C.init  | heredado de B en el fichero A.js:30
 * CAMBIAR YA POR EL AMOR DEL SEÑOR underscore... por algo mas eficiente.
 * Refactorizar x10000
 * SAMU! haz commit de los cambios que haz hecho!
-* Agregar tag @throweable a metodos/funciones, simplemente establece que ese metodo puede arrojar exceptions, no que exception, ni de que tipo ni por que.
+* Agregar tag @throwable a metodos/funciones, simplemente establece que ese metodo puede arrojar exceptions, no que exception, ni de que tipo ni por que.
