@@ -1,7 +1,7 @@
 * Links, deben poder resolver links dentro de texto, ejemplo:
 `@see type in http://api.jquery.com/ajax`
 ya que la url mencionada no tiene anchors al punto que se pide.
-* Arreglar el algoritmo de busqueda jerarquica de metodos, ya que cuando la herencia es de 2do nivel, se esta perdiendo en que clase realmente esta definido el metodo o propiedad Ejemplo:
+* **(Solucionado desde jsdoc3)** Arreglar el algoritmo de busqueda jerarquica de metodos, ya que cuando la herencia es de 2do nivel, se esta perdiendo en que clase realmente esta definido el metodo o propiedad Ejemplo:
 A -> B -> C
 A.init()
 en la doc de C pone
