@@ -11,3 +11,5 @@ C.init  | heredado de B en el fichero A.js:30
 * Refactorizar x10000
 * SAMU! haz commit de los cambios que haz hecho!
 * Agregar tag @throwable a metodos/funciones, simplemente establece que ese metodo puede arrojar exceptions, no que exception, ni de que tipo ni por que.
+* Template Events en Namespaces (namespaces con metodos estaticos)
+* Fires ascendente, si un método de una clase tiene fires, esa clase también tiene fires, explicando en que método.
