@@ -1,1 +1,0 @@
-Welcome to the jsdoc3Template wiki!
