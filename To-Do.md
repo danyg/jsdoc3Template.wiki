@@ -13,4 +13,3 @@ C.init  | heredado de B en el fichero A.js:30
 * Agregar tag @throwable a metodos/funciones, simplemente establece que ese metodo puede arrojar exceptions, no que exception, ni de que tipo ni por que.
 * **TO TEST:** Template Events en Namespaces (namespaces con metodos estaticos)
 * Fires ascendente, si un método de una clase tiene fires, esa clase también tiene fires, explicando en que método.
-* Resolver el problema de los elemento inherited que aparecen 2 veces si se documenta una sobreescritura de metodo, aparece el elemento padre y el elemento sobreescrito, deberia mostrar ambos pero jerarquizados y con una sola entrada en el summary (y que en dicha entrada diga definido en esta clase no en el padre)
