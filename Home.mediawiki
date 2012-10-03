@@ -1,3 +1,28 @@
 Welcome to the jsdoc3Template wiki!
 
 [[To Do]]
+
+
+Screenshots
+-----------
+
+*Class description*
+[[/screenshots/Class.png|frame|Class description]]
+
+*Classes list*
+[[/screenshots/ClassList.png|frame|Classes list]]
+
+*Event description*
+[[/screenshots/EventDescription.png|Event description]]
+
+*Event list*
+[[Image:/screenshots/eventList.png|Event list]]
+
+*File view*
+[[Image:/screenshots/FileView.png|File view]]
+
+*Search & Index list*
+[[Image:/screenshots/Index_Search.png|Search & Index list]]
+
+*Namespaces list*
+[[Image:/screenshots/namespaces.png|Namespaces list]]
