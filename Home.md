@@ -3,7 +3,7 @@ Welcome to the jsdoc3Template wiki!
 [[To Do]]
 
 
-Screenshots
+Screenshots<a id="screenshots"></a>
 -----------
 
 **Class description**
