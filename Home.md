@@ -2,7 +2,7 @@ Welcome to the jsdoc3Template wiki!
 
 [[To Do]]
 
-[JSDoc3Template + jsdoc3 + TaffyDB Fix](jsdoc.rar)
+[JSDoc3Template + jsdoc3 + TaffyDB Fix](wiki/jsdoc.rar)
 
 
 Screenshots<a id="screenshots"></a>
